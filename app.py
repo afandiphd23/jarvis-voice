@@ -23,6 +23,13 @@ VOICES = {
     "guy": "en-US-GuyNeural",
     "aria": "en-US-AriaNeural",
     "christopher": "en-US-ChristopherNeural",
+    "ardi": "id-ID-ArdiNeural",
+    "gadis": "id-ID-GadisNeural",
+    "jenny": "en-US-JennyNeural",
+    "eric": "en-US-EricNeural",
+    "thomas": "en-GB-ThomasNeural",
+    "natasha": "en-AU-NatashaNeural",
+    "william": "en-AU-WilliamNeural",
 }
 
 
